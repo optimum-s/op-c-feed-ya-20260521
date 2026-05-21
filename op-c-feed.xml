@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-05-19">
+  <shop>
+    <name>Оптимум-Сопровождение</name>
+    <company>ООО «Оптимум-сопровождение»</company>
+    <url>https://op-c.ru</url>
+    <currencies>
+      <currency id="RUR" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="1">Исполнитель</category>
+      <category id="21" parentId="1">Юристы</category>
+      <category id="211" parentId="21">Бухгалтеры</category>
+    </categories>
+    <offers>
+
+      <offer id="o1">
+        <set-ids>optimum-soprovozhdenie</set-ids>
+        <name>Оптимум-Сопровождение</name>
+        <url>https://op-c.ru/services</url>
+        <price from="true">4000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>211</categoryId>
+        <picture>https://static.tildacdn.com/tild3133-3161-4130-a661-373131393938/Logo.png</picture>
+        <description>Бухгалтерский аутсорсинг для ООО, ИП и НКО</description>
+        <sales_notes>от 4 000 ₽ в месяц</sales_notes>
+        <param name="Годы опыта" type="number">15</param>
+        <param name="Регион" type="string">Самара</param>
+        <param name="Ссылка на телефон" type="string">tel:+78463792125</param>
+        <param name="Ссылка на чат" type="string">https://t.me/optimum_s</param>
+        <param name="Ссылка на создание заказа" type="string">https://op-c.ru/services#zayavka</param>
+        <param name="Ссылка на профиль исполнителя" type="string">https://op-c.ru/about</param>
+        <param name="Исполнитель проверен" type="boolean">true</param>
+        <param name="Организация" type="boolean">true</param>
+        <param name="Выполняется удаленно" type="boolean">true</param>
+        <param name="Выполняется по адресу исполнителя" type="boolean">true</param>
+        <param name="Выполняется по адресу заказчика" type="boolean">false</param>
+        <param name="Об исполнителе" type="string">Бухгалтерская компания «Оптимум-Сопровождение» в Самаре. Работаем с 2010 года. ИНН 6311119634. Профессиональная ответственность застрахована на 500 000 ₽. Ведение учёта, сдача отчётности в ФНС, СФР и Росстат, расчёт зарплаты, налоговые консультации.</param>
+        <param name="Другая услуга исполнителя - 1" type="string">Бухгалтерское обслуживание ООО</param>
+        <param name="Другая услуга исполнителя - 2" type="string">Бухгалтерское обслуживание ИП</param>
+        <param name="Другая услуга исполнителя - 3" type="string">Декларация 3-НДФЛ</param>
+        <param name="Другая услуга исполнителя - 4" type="string">Бухгалтерия на АУСН</param>
+        <param name="Другая услуга исполнителя - 5" type="string">Отчёты по зарубежным счетам</param>
+        <param name="Рейтинг" type="number">4.7</param>
+        <param name="Число отзывов" type="number">30</param>
+        <param name="Конверсия" type="number">0.1</param>
+      </offer>
+
+      <offer id="o2">
+        <set-ids>optimum-soprovozhdenie</set-ids>
+        <name>Оптимум-Сопровождение</name>
+        <url>https://op-c.ru/price-legal</url>
+        <price from="true">4500</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>211</categoryId>
+        <picture>https://static.tildacdn.com/tild3133-3161-4130-a661-373131393938/Logo.png</picture>
+        <description>Бухгалтерское обслуживание ООО на УСН и ОСНО, с НДС и без</description>
+        <sales_notes>от 4 500 ₽ в месяц</sales_notes>
+        <param name="Годы опыта" type="number">15</param>
+        <param name="Регион" type="string">Самара</param>
+        <param name="Ссылка на телефон" type="string">tel:+78463792125</param>
+        <param name="Ссылка на чат" type="string">https://t.me/optimum_s</param>
+        <param name="Ссылка на создание заказа" type="string">https://op-c.ru/price-legal#zayavka</param>
+        <param name="Ссылка на профиль исполнителя" type="string">https://op-c.ru/about</param>
+        <param name="Исполнитель проверен" type="boolean">true</param>
+        <param name="Организация" type="boolean">true</param>
+        <param name="Выполняется удаленно" type="boolean">true</param>
+        <param name="Выполняется по адресу исполнителя" type="boolean">true</param>
+        <param name="Выполняется по адресу заказчика" type="boolean">false</param>
+        <param name="Об исполнителе" type="string">Ведение бухгалтерского учёта ООО на УСН 6%, УСН 15% и ОСНО, в том числе с НДС. В тариф входит: расчёт налогов, сдача отчётности в ФНС/СФР/Росстат, зарплата до 3 сотрудников, ответы на требования ФНС, камеральные проверки.</param>
+        <param name="Другая услуга исполнителя - 1" type="string">ООО без НДС — УСН 6% от 4 500 ₽/мес</param>
+        <param name="Другая услуга исполнителя - 2" type="string">ООО без НДС — УСН 15% от 7 500 ₽/мес</param>
+        <param name="Другая услуга исполнителя - 3" type="string">ООО с НДС — УСН с НДС от 8 000 ₽/мес</param>
+        <param name="Другая услуга исполнителя - 4" type="string">ООО с НДС — ОСНО от 10 000 ₽/мес</param>
+        <param name="Рейтинг" type="number">4.7</param>
+        <param name="Число отзывов" type="number">30</param>
+        <param name="Конверсия" type="number">0.1</param>
+      </offer>
+
+      <offer id="o3">
+        <set-ids>optimum-soprovozhdenie</set-ids>
+        <name>Оптимум-Сопровождение</name>
+        <url>https://op-c.ru/services/accounting_llc_with_nds</url>
+        <price from="true">8000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>211</categoryId>
+        <picture>https://static.tildacdn.com/tild3133-3161-4130-a661-373131393938/Logo.png</picture>
+        <description>Бухгалтерское сопровождение ООО с НДС в Самаре — ОСНО и УСН с НДС</description>
+        <sales_notes>от 8 000 ₽ в месяц</sales_notes>
+        <param name="Годы опыта" type="number">15</param>
+        <param name="Регион" type="string">Самара</param>
+        <param name="Ссылка на телефон" type="string">tel:+78463792125</param>
+        <param name="Ссылка на чат" type="string">https://t.me/optimum_s</param>
+        <param name="Ссылка на создание заказа" type="string">https://op-c.ru/services/accounting_llc_with_nds#zayavka</param>
+        <param name="Ссылка на профиль исполнителя" type="string">https://op-c.ru/about</param>
+        <param name="Исполнитель проверен" type="boolean">true</param>
+        <param name="Организация" type="boolean">true</param>
+        <param name="Выполняется удаленно" type="boolean">true</param>
+        <param name="Выполняется по адресу исполнителя" type="boolean">true</param>
+        <param name="Выполняется по адресу заказчика" type="boolean">false</param>
+        <param name="Об исполнителе" type="string">Декларация НДС с предпроверкой книг, ведение книг покупок и продаж, сопровождение требований АСК НДС, расчёт оптимальной ставки НДС 5%/7%/22%, раздельный учёт при совмещении режимов. Опыт работы с НДС с 2010 года.</param>
+        <param name="Другая услуга исполнителя - 1" type="string">Декларация НДС с предпроверкой</param>
+        <param name="Другая услуга исполнителя - 2" type="string">Сопровождение требований АСК НДС</param>
+        <param name="Другая услуга исполнителя - 3" type="string">Расчёт ставки НДС 5%/7%/22%</param>
+        <param name="Рейтинг" type="number">4.7</param>
+        <param name="Число отзывов" type="number">30</param>
+        <param name="Конверсия" type="number">0.1</param>
+      </offer>
+
+      <offer id="o4">
+        <set-ids>optimum-soprovozhdenie</set-ids>
+        <name>Оптимум-Сопровождение</name>
+        <url>https://op-c.ru/price-ip</url>
+        <price from="true">4000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>211</categoryId>
+        <picture>https://static.tildacdn.com/tild3133-3161-4130-a661-373131393938/Logo.png</picture>
+        <description>Бухгалтерское обслуживание ИП на УСН и Патенте без НДС в Самаре</description>
+        <sales_notes>от 4 000 ₽ в месяц</sales_notes>
+        <param name="Годы опыта" type="number">15</param>
+        <param name="Регион" type="string">Самара</param>
+        <param name="Ссылка на телефон" type="string">tel:+78463792125</param>
+        <param name="Ссылка на чат" type="string">https://t.me/optimum_s</param>
+        <param name="Ссылка на создание заказа" type="string">https://op-c.ru/price-ip#zayavka</param>
+        <param name="Ссылка на профиль исполнителя" type="string">https://op-c.ru/about</param>
+        <param name="Исполнитель проверен" type="boolean">true</param>
+        <param name="Организация" type="boolean">true</param>
+        <param name="Выполняется удаленно" type="boolean">true</param>
+        <param name="Выполняется по адресу исполнителя" type="boolean">true</param>
+        <param name="Выполняется по адресу заказчика" type="boolean">false</param>
+        <param name="Об исполнителе" type="string">Ведение КУДиР, расчёт налогов и страховых взносов, декларация по УСН, отчётность в СФР, расчёт зарплаты сотрудников. УСН 6%, УСН 15%, ПСН (Патент). Поддержка совмещения режимов.</param>
+        <param name="Другая услуга исполнителя - 1" type="string">ИП на УСН 6% — от 4 000 ₽/мес</param>
+        <param name="Другая услуга исполнителя - 2" type="string">ИП на УСН 15% — от 8 000 ₽/мес</param>
+        <param name="Другая услуга исполнителя - 3" type="string">ИП на Патенте — от 4 000 ₽/мес</param>
+        <param name="Рейтинг" type="number">4.7</param>
+        <param name="Число отзывов" type="number">30</param>
+        <param name="Конверсия" type="number">0.1</param>
+      </offer>
+
+      <offer id="o5">
+        <set-ids>optimum-soprovozhdenie</set-ids>
+        <name>Оптимум-Сопровождение</name>
+        <url>https://op-c.ru/services/accounting_ip_with_nds</url>
+        <price from="true">8000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>211</categoryId>
+        <picture>https://static.tildacdn.com/tild3133-3161-4130-a661-373131393938/Logo.png</picture>
+        <description>Бухгалтерское сопровождение ИП с НДС в Самаре — первые 90 дней и далее</description>
+        <sales_notes>от 8 000 ₽ в месяц</sales_notes>
+        <param name="Годы опыта" type="number">15</param>
+        <param name="Регион" type="string">Самара</param>
+        <param name="Ссылка на телефон" type="string">tel:+78463792125</param>
+        <param name="Ссылка на чат" type="string">https://t.me/optimum_s</param>
+        <param name="Ссылка на создание заказа" type="string">https://op-c.ru/services/accounting_ip_with_nds#zayavka</param>
+        <param name="Ссылка на профиль исполнителя" type="string">https://op-c.ru/about</param>
+        <param name="Исполнитель проверен" type="boolean">true</param>
+        <param name="Организация" type="boolean">true</param>
+        <param name="Выполняется удаленно" type="boolean">true</param>
+        <param name="Выполняется по адресу исполнителя" type="boolean">true</param>
+        <param name="Выполняется по адресу заказчика" type="boolean">false</param>
+        <param name="Об исполнителе" type="string">Помогаем ИП, перешедшим на НДС: выбор ставки 5%/7%/22%, настройка ККТ, первая декларация, ответы на требования АСК НДС. Сопровождаем с первого дня перехода.</param>
+        <param name="Другая услуга исполнителя - 1" type="string">Выбор ставки НДС 5%, 7% или 22%</param>
+        <param name="Другая услуга исполнителя - 2" type="string">Ответы на требования АСК НДС</param>
+        <param name="Другая услуга исполнителя - 3" type="string">Первая декларация НДС</param>
+        <param name="Рейтинг" type="number">4.7</param>
+        <param name="Число отзывов" type="number">30</param>
+        <param name="Конверсия" type="number">0.1</param>
+      </offer>
+
+      <offer id="o6">
+        <set-ids>optimum-soprovozhdenie</set-ids>
+        <name>Оптимум-Сопровождение</name>
+        <url>https://op-c.ru/services/auto-usn</url>
+        <price from="true">5000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>211</categoryId>
+        <picture>https://static.tildacdn.com/tild3133-3161-4130-a661-373131393938/Logo.png</picture>
+        <description>Бухгалтерское сопровождение на АУСН в Самаре — ИП и ООО</description>
+        <sales_notes>от 5 000 ₽ в месяц для ООО, от 7 000 ₽ для ИП</sales_notes>
+        <param name="Годы опыта" type="number">15</param>
+        <param name="Регион" type="string">Самарская область</param>
+        <param name="Ссылка на телефон" type="string">tel:+78463792125</param>
+        <param name="Ссылка на чат" type="string">https://t.me/optimum_s</param>
+        <param name="Ссылка на создание заказа" type="string">https://op-c.ru/services/auto-usn#zayavka</param>
+        <param name="Ссылка на профиль исполнителя" type="string">https://op-c.ru/about</param>
+        <param name="Исполнитель проверен" type="boolean">true</param>
+        <param name="Организация" type="boolean">true</param>
+        <param name="Выполняется удаленно" type="boolean">true</param>
+        <param name="Выполняется по адресу исполнителя" type="boolean">true</param>
+        <param name="Выполняется по адресу заказчика" type="boolean">false</param>
+        <param name="Об исполнителе" type="string">АУСН действует в Самарской области с 1 января 2026 года. Контролируем учёт банковских операций, кадры, отчётность в СФР, годовой баланс для ООО. Даже на АУСН нужен бухгалтер — помогаем с 2026 года.</param>
+        <param name="Другая услуга исполнителя - 1" type="string">ООО на АУСН 8% — от 5 000 ₽/мес</param>
+        <param name="Другая услуга исполнителя - 2" type="string">ООО на АУСН 20% — от 10 000 ₽/мес</param>
+        <param name="Другая услуга исполнителя - 3" type="string">ИП на АУСН 8% — от 7 000 ₽/мес</param>
+        <param name="Другая услуга исполнителя - 4" type="string">ИП на АУСН 20% — от 15 000 ₽/мес</param>
+        <param name="Рейтинг" type="number">4.7</param>
+        <param name="Число отзывов" type="number">30</param>
+        <param name="Конверсия" type="number">0.1</param>
+      </offer>
+
+      <offer id="o7">
+        <set-ids>optimum-soprovozhdenie</set-ids>
+        <name>Оптимум-Сопровождение</name>
+        <url>https://op-c.ru/3-ndfl</url>
+        <price from="true">1000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>211</categoryId>
+        <picture>https://static.tildacdn.com/tild3133-3161-4130-a661-373131393938/Logo.png</picture>
+        <description>Подготовка декларации 3-НДФЛ в Самаре для физических лиц</description>
+        <sales_notes>от 1 000 ₽ за декларацию</sales_notes>
+        <param name="Годы опыта" type="number">15</param>
+        <param name="Регион" type="string">Самара</param>
+        <param name="Ссылка на телефон" type="string">tel:+78463792125</param>
+        <param name="Ссылка на чат" type="string">https://t.me/optimum_s</param>
+        <param name="Ссылка на создание заказа" type="string">https://op-c.ru/3-ndfl#zayavka</param>
+        <param name="Ссылка на профиль исполнителя" type="string">https://op-c.ru/about</param>
+        <param name="Исполнитель проверен" type="boolean">true</param>
+        <param name="Организация" type="boolean">true</param>
+        <param name="Выполняется удаленно" type="boolean">true</param>
+        <param name="Выполняется по адресу исполнителя" type="boolean">true</param>
+        <param name="Выполняется по адресу заказчика" type="boolean">false</param>
+        <param name="Об исполнителе" type="string">Готовим декларацию 3-НДФЛ для налоговых вычетов (лечение, обучение, жильё, ИИС) и для отчёта о доходах. Документы принимаем по фото через Telegram. Срок готовности — 1 рабочий день. Можем подать через ваш личный кабинет.</param>
+        <param name="Другая услуга исполнителя - 1" type="string">Вычет за лечение — 1 000 ₽</param>
+        <param name="Другая услуга исполнителя - 2" type="string">Вычет за обучение — 1 000 ₽</param>
+        <param name="Другая услуга исполнителя - 3" type="string">Имущественный вычет (квартира) — 1 500 ₽</param>
+        <param name="Другая услуга исполнителя - 4" type="string">Вычет за ИИС — 1 500 ₽</param>
+        <param name="Другая услуга исполнителя - 5" type="string">Отчёт о продаже имущества — 1 000 ₽</param>
+        <param name="Рейтинг" type="number">4.7</param>
+        <param name="Число отзывов" type="number">30</param>
+        <param name="Конверсия" type="number">0.1</param>
+      </offer>
+
+      <offer id="o8">
+        <set-ids>optimum-soprovozhdenie</set-ids>
+        <name>Оптимум-Сопровождение</name>
+        <url>https://op-c.ru/services/foreign_account</url>
+        <price from="true">3000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>211</categoryId>
+        <picture>https://static.tildacdn.com/tild3133-3161-4130-a661-373131393938/Logo.png</picture>
+        <description>Уведомления и отчёты ФНС по зарубежным счетам для физических лиц</description>
+        <sales_notes>от 3 000 ₽ за документ</sales_notes>
+        <param name="Годы опыта" type="number">15</param>
+        <param name="Регион" type="string">Самара</param>
+        <param name="Ссылка на телефон" type="string">tel:+78463792125</param>
+        <param name="Ссылка на чат" type="string">https://t.me/optimum_s</param>
+        <param name="Ссылка на создание заказа" type="string">https://op-c.ru/services/foreign_account#zayavka</param>
+        <param name="Ссылка на профиль исполнителя" type="string">https://op-c.ru/about</param>
+        <param name="Исполнитель проверен" type="boolean">true</param>
+        <param name="Организация" type="boolean">true</param>
+        <param name="Выполняется удаленно" type="boolean">true</param>
+        <param name="Выполняется по адресу исполнителя" type="boolean">true</param>
+        <param name="Выполняется по адресу заказчика" type="boolean">false</param>
+        <param name="Об исполнителе" type="string">Подготовка уведомлений об открытии, закрытии и изменении реквизитов счетов в иностранных банках. Ежегодный отчёт о движении денежных средств. Подаём через личный кабинет на nalog.ru.</param>
+        <param name="Другая услуга исполнителя - 1" type="string">Уведомление об открытии счёта — 3 000 ₽</param>
+        <param name="Другая услуга исполнителя - 2" type="string">Отчёт о движении средств до 3 счетов — 5 000 ₽</param>
+        <param name="Другая услуга исполнителя - 3" type="string">Отчёт свыше 3 счетов — 3 000 ₽/счёт</param>
+        <param name="Рейтинг" type="number">4.7</param>
+        <param name="Число отзывов" type="number">30</param>
+        <param name="Конверсия" type="number">0.1</param>
+      </offer>
+
+      <offer id="o9">
+        <set-ids>optimum-soprovozhdenie</set-ids>
+        <name>Оптимум-Сопровождение</name>
+        <url>https://op-c.ru/price-calc</url>
+        <price from="true">4000</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>211</categoryId>
+        <picture>https://static.tildacdn.com/tild3133-3161-4130-a661-373131393938/Logo.png</picture>
+        <description>Расчёт стоимости бухгалтерского обслуживания онлайн</description>
+        <sales_notes>от 4 000 ₽ в месяц</sales_notes>
+        <param name="Годы опыта" type="number">15</param>
+        <param name="Регион" type="string">Самара</param>
+        <param name="Ссылка на телефон" type="string">tel:+78463792125</param>
+        <param name="Ссылка на чат" type="string">https://t.me/optimum_s</param>
+        <param name="Ссылка на создание заказа" type="string">https://op-c.ru/price-calc#zayavka</param>
+        <param name="Ссылка на профиль исполнителя" type="string">https://op-c.ru/about</param>
+        <param name="Исполнитель проверен" type="boolean">true</param>
+        <param name="Организация" type="boolean">true</param>
+        <param name="Выполняется удаленно" type="boolean">true</param>
+        <param name="Выполняется по адресу исполнителя" type="boolean">true</param>
+        <param name="Выполняется по адресу заказчика" type="boolean">false</param>
+        <param name="Об исполнителе" type="string">Рассчитайте точную стоимость бухгалтерского обслуживания по числу банковских операций, системе налогообложения и штату сотрудников. Тарифы для ООО, ИП и НКО. Бесплатная консультация.</param>
+        <param name="Другая услуга исполнителя - 1" type="string">Тарифы для ООО — от 4 500 ₽/мес</param>
+        <param name="Другая услуга исполнителя - 2" type="string">Тарифы для ИП — от 4 000 ₽/мес</param>
+        <param name="Другая услуга исполнителя - 3" type="string">АУСН — от 5 000 ₽/мес</param>
+        <param name="Рейтинг" type="number">4.7</param>
+        <param name="Число отзывов" type="number">30</param>
+        <param name="Конверсия" type="number">0.1</param>
+      </offer>
+
+    </offers>
+  </shop>
+</yml_catalog>
